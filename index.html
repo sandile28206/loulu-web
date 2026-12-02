@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loulou Beauty Boutique | Hair, Makeup &amp; Lashes</title>
+<meta name="description" content="Loulou Beauty Boutique: professional hair installations, pondos, makeup and individual lashes. Book your appointment online.">
+<link rel="icon" href="images/logo.jpg"><link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet"></head>
+<body>
+<header class="nav"><a href="#home"><img src="images/logo.jpg" alt="Loulou Beauty Boutique" class="logo"></a>
+<button id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+<nav id="menu" aria-label="Main"><a href="#services">Services</a><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a><a href="#book" class="btn">Book Appointment</a></nav></header>
+
+<main>
+<section id="home" class="hero"><div class="hero-in reveal"><p class="script">Loulou Beauty Boutique</p>
+<h1>Enhance Your Beauty, Elevate Your Confidence.</h1>
+<p>Experience professional hair styling, makeup and beauty services designed to make you look and feel amazing.</p>
+<div class="row"><a href="#book" class="btn">Book Appointment</a><a href="#services" class="btn-o">Explore Our Services</a></div></div></section>
+
+<section id="services" class="wrap"><h2>Services &amp; Pricing</h2><div id="serviceGrid" class="grid"></div></section>
+
+<section id="about" class="about"><div class="wrap two"><img src="images/lashes.jpg" alt="Lash application at the salon" loading="lazy">
+<div><h2>About Loulou Beauty Boutique</h2><p>Loulou Beauty Boutique offers hair installations, pondos, makeup and individual lashes in a warm, professional space.</p>
+<h3>Our Mission</h3><p>To deliver professional, attentive beauty services that bring out your best look.</p>
+<h3>Our Vision</h3><p>To be the first name clients think of for hair, makeup and lashes.</p>
+<h3>Why Choose Us</h3><p>Skilled stylists, clear pricing in Rand and easy booking. <em>(Owner: replace this text with your own story.)</em></p></div></div></section>
+
+<section id="gallery" class="wrap"><h2>Beauty Gallery</h2><div id="filters" class="filters"></div><div id="galleryGrid" class="grid g4"></div></section>
+
+<section id="book" class="book"><div class="wrap narrow"><h2>Book Your Appointment</h2>
+<form id="bookForm" novalidate>
+<label>Service<select id="service" required></select></label>
+<label>Date<input type="date" id="date" required></label>
+<div><span>Available times</span><div id="times" class="times" role="radiogroup"></div></div>
+<label>Full name<input id="name" required autocomplete="name"></label>
+<label>Phone number<input id="phone" type="tel" required autocomplete="tel"></label>
+<label>Email address<input id="email" type="email" required autocomplete="email"></label>
+<label>Notes (optional)<textarea id="notes" rows="3"></textarea></label>
+<p id="review" class="review" hidden></p><p id="err" class="err" role="alert"></p>
+<button class="btn" type="submit">Send Booking Request on WhatsApp</button>
+<p class="small">Your request opens in WhatsApp with the details filled in. It is only confirmed once the salon replies.</p></form></div></section>
+
+<section id="contact" class="wrap two"><div><h2>Contact Us</h2>
+<p><a href="tel:0785950159">📞 0785950159</a></p><p><a href="mailto:nokulungangeleka31@gmail.com">✉️ nokulungangeleka31@gmail.com</a></p>
+<p><a class="btn" target="_blank" rel="noopener" id="waLink">WhatsApp Us</a></p>
+<h3>Opening Hours</h3><ul id="hours"></ul><h3>Location</h3><p id="address"></p><p><a id="mapLink" target="_blank" rel="noopener">Open in Google Maps</a></p></div>
+<form id="contactForm" novalidate><label>Name<input id="cName" required></label><label>Email<input id="cEmail" type="email" required></label>
+<label>Message<textarea id="cMsg" rows="5" required></textarea></label><p id="cErr" class="err" role="alert"></p><button class="btn" type="submit">Send Message</button></form></section>
+</main>
+
+<footer><img src="images/logo.jpg" alt="Loulou Beauty Boutique" class="logo big"><p>0785950159 · nokulungangeleka31@gmail.com</p><p class="small">© <span id="yr"></span> Loulou Beauty Boutique</p></footer>
+<div id="lightbox" role="dialog" aria-label="Photo preview" hidden><img alt=""></div>
+<script src="js/script.js"></script></body></html>
