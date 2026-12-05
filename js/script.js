@@ -6,11 +6,11 @@ const CONFIG={whatsapp:'27785950159',email:'nokulungangeleka31@gmail.com',
 const SERVICES=[
  {id:1,name:'Installation',desc:'Flawless wig and weave installation.',price:300,from:true,img:'frontal-install'},
  {id:2,name:'Frontal Pondos',desc:'Neat frontal pondo styling.',price:550,from:true,img:'frontal-pondo',pos:'center 15%'},
- {id:3,name:'Makeup',desc:'Glam makeup for any occasion.',price:450,from:true,img:'hero-glam'},
+ {id:3,name:'Makeup',desc:'Glam makeup for any occasion.',price:450,from:true,img:'makeup'},
  {id:4,name:'Normal Pondo',desc:'Classic pondo hairstyle.',price:350,from:false,img:'pondo',pos:'center 65%'},
  {id:5,name:'Individual Lashes',desc:'Natural, fluffy individual lashes.',price:150,from:true,img:'lashes'},
  {id:6,name:'Tint',desc:'Brow and lash tint.',price:100,from:false,img:'tint',pos:'center'}];
-const GALLERY=[{img:'frontal-install',cat:'Frontal & Installation'},{img:'hair-styling',cat:'Hair Styling'},{img:'hero-glam',cat:'Makeup'},{img:'lashes',cat:'Lashes'},{img:'frontal-pondo',cat:'Frontal & Installation',pos:'center 15%'},{img:'pondo',cat:'Pondo Hairstyles',pos:'center 65%'},{img:'tint',cat:'Brow Tint',pos:'center'}];
+const GALLERY=[{img:'frontal-install',cat:'Frontal & Installation'},{img:'hair-styling',cat:'Hair Styling'},{img:'makeup',cat:'Makeup'},{img:'lashes',cat:'Lashes'},{img:'frontal-pondo',cat:'Frontal & Installation',pos:'center 15%'},{img:'pondo',cat:'Pondo Hairstyles',pos:'center 65%'},{img:'tint',cat:'Brow Tint',pos:'center'}];
 // ===== Helpers =====
 const $=id=>document.getElementById(id),esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const price=s=>(s.from?'From ':'')+'R'+s.price,wa=t=>`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(t)}`;
